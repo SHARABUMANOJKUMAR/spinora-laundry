@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spinora — Laundry, Handled. Book • Pickup • Wash • Track • Deliver | Shaivika Groups</title>
+<meta name="description" content="Spinora by Shaivika Groups — hyperlocal laundry pickup & delivery marketplace. Bengaluru pilot in HSR Layout. Transparent prices from ₹99/kg, OTP handovers, live order tracking.">
+<meta name="theme-color" content="#4C1D95">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spinora">
+<meta property="og:title" content="Spinora — Laundry, Handled.">
+<meta property="og:description" content="Book a pickup, we wash and return your clothes in 24 hours. Prices from ₹99/kg, OTP-verified handovers. Bengaluru pilot — HSR Layout.">
+<meta property="og:image" content="https://shaivika-laundry-ondemand.vercel.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spinora — Laundry, Handled.">
+<meta name="twitter:description" content="Hyperlocal laundry pickup & delivery by Shaivika Groups. Prices from ₹99/kg, live tracking, OTP handovers.">
+<meta name="twitter:image" content="https://shaivika-laundry-ondemand.vercel.app/assets/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261222c">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/" aria-label="Spinora home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="bm-g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7C3AED"/><stop offset=".55" stop-color="#6D28D9"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs><circle cx="32" cy="32" r="23" fill="none" stroke="url(#bm-g)" stroke-width="8.5"/><path d="M17 38c5-6.5 10 2 15-3s10 2 15-3" fill="none" stroke="#06B6D4" stroke-width="5.5" stroke-linecap="round"/><circle cx="43.5" cy="20.5" r="3.4" fill="#F59E0B"/><circle cx="24" cy="19.5" r="2.4" fill="#A78BFA"/></svg></span>
+      <span class="brand-text">Spin<strong>ora</strong><small>by Shaivika Groups</small></span>
+    </a>
+    <nav class="pill-nav" id="mainNav" aria-label="Main">
+      <a href="#/" data-route="home">Home</a>
+      <span class="nav-drop">
+        <button class="nav-drop-btn" id="servicesBtn" aria-haspopup="true" aria-expanded="false">Services
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <span class="mega-menu" id="megaMenu" role="menu" aria-label="Services">
+          <a class="mega-item" href="#/book?service=wash-fold" role="menuitem"><b>Wash &amp; Fold</b><span>₹99/kg • 24 hours</span></a>
+          <a class="mega-item" href="#/book?service=wash-iron" role="menuitem"><b>Wash &amp; Iron</b><span>₹149/kg • 24–36 hours</span></a>
+          <a class="mega-item" href="#/book?service=dry-clean" role="menuitem"><b>Dry Clean</b><span>₹199/piece • 48 hours</span></a>
+          <a class="mega-item" href="#/book?service=premium" role="menuitem"><b>Premium Care</b><span>₹249/kg • 36 hours</span></a>
+          <a class="mega-item mega-all" href="#/pricing" role="menuitem"><b>View all services &amp; pricing →</b><span>Transparent, no sales call</span></a>
+        </span>
+      </span>
+      <a href="#/book" data-route="book">Book</a>
+      <a href="#/track" data-route="track">Track</a>
+      <a href="#/partner" data-route="partner">Laundry Partner</a>
+      <a href="#/delivery" data-route="delivery">Delivery</a>
+      <a href="#/admin" data-route="admin">Admin</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search order" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+      <a class="btn btn-primary btn-sm" href="#/book">Book Pickup</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+  <div class="mnav-sheet">
+    <div class="mnav-head">
+      <a class="brand" href="#/" aria-label="Spinora home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="mn-g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7C3AED"/><stop offset=".55" stop-color="#6D28D9"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs><circle cx="32" cy="32" r="23" fill="none" stroke="url(#mn-g)" stroke-width="8.5"/><path d="M17 38c5-6.5 10 2 15-3s10 2 15-3" fill="none" stroke="#06B6D4" stroke-width="5.5" stroke-linecap="round"/><circle cx="43.5" cy="20.5" r="3.4" fill="#F59E0B"/><circle cx="24" cy="19.5" r="2.4" fill="#A78BFA"/></svg></span>
+        <span class="brand-text">Spin<strong>ora</strong><small>by Shaivika Groups</small></span>
+      </a>
+      <button class="mnav-close" id="menuClose" aria-label="Close menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    </div>
+    <nav class="mnav-body" aria-label="Menu">
+      <p class="mnav-group">Book &amp; track</p>
+      <a class="mnav-row" href="#/book" data-route="book"><span class="mnav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M4 10h16M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span><span class="mnav-tx"><b>Book a Pickup</b><small>Wash &amp; Fold from ₹99/kg</small></span><svg class="mnav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="mnav-row" href="#/track" data-route="track"><span class="mnav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.4-6.5-10.4A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.6C18.5 15.6 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="10.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.9"/></svg></span><span class="mnav-tx"><b>Track Order</b><small>Live status + OTP handovers</small></span><svg class="mnav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="mnav-row" href="#/pricing" data-route="pricing"><span class="mnav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="8" cy="8" r="1.8" fill="currentColor"/></svg></span><span class="mnav-tx"><b>Services &amp; Pricing</b><small>Every price public, no quotes</small></span><svg class="mnav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <p class="mnav-group">Partners &amp; business</p>
+      <a class="mnav-row" href="#/partner" data-route="partner"><span class="mnav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="13" r="4.4" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M8.6 13c1.1-1.5 2.3.5 3.4-.7s2.3.5 3.4-.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="mnav-tx"><b>Laundry Partner</b><small>Partner dashboard</small></span><svg class="mnav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="mnav-row" href="#/delivery" data-route="delivery"><span class="mnav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="7" cy="18" r="1.9" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17.5" cy="18" r="1.9" fill="none" stroke="currentColor" stroke-width="1.9"/></svg></span><span class="mnav-tx"><b>Delivery Partner</b><small>Rider tasks &amp; earnings</small></span><svg class="mnav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="mnav-row" href="#/business" data-route="business"><span class="mnav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 10h4a1 1 0 0 1 1 1v10M2.5 21h19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M7.5 8h4M7.5 12h4M7.5 16h4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span><span class="mnav-tx"><b>Spinora for Business</b><small>B2B bulk &amp; monthly invoice</small></span><svg class="mnav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="mnav-row" href="#/admin" data-route="admin"><span class="mnav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="mnav-tx"><b>Admin Console</b><small>Operations control room</small></span><svg class="mnav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <p class="mnav-group">Help</p>
+      <a class="mnav-row" href="#/faq" data-route="faq"><span class="mnav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M9.5 9.3A2.6 2.6 0 1 1 12 12.4V14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="17" r="1.2" fill="currentColor"/></svg></span><span class="mnav-tx"><b>FAQ</b><small>Pickup, prices, safety &amp; more</small></span><svg class="mnav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="mnav-row" href="#/" data-route="home"><span class="mnav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg></span><span class="mnav-tx"><b>Home</b><small>Spinora — laundry, handled</small></span><svg class="mnav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </nav>
+    <div class="mnav-foot">
+      <a class="btn btn-primary mnav-cta" href="#/book">Book Pickup — Pay on Delivery</a>
+      <p>Bengaluru pilot • HSR Layout • Free delivery above ₹499</p>
+    </div>
+  </div>
+</div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="fl-g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#A78BFA"/><stop offset=".55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs><circle cx="32" cy="32" r="23" fill="none" stroke="url(#fl-g)" stroke-width="8.5"/><path d="M17 38c5-6.5 10 2 15-3s10 2 15-3" fill="none" stroke="#67E8F9" stroke-width="5.5" stroke-linecap="round"/><circle cx="43.5" cy="20.5" r="3.4" fill="#FBBF24"/><circle cx="24" cy="19.5" r="2.4" fill="#C4B5FD"/></svg>
+        <span class="brand-text light">Spin<strong>ora</strong></span>
+      </div>
+      <p>Make laundry effortless. A neighbourhood-first marketplace built around convenience, trust and reliable delivery.</p>
+      <p class="footer-tag">Book • Pickup • Wash • Track • Deliver</p>
+      <p class="footer-contact">Bengaluru pilot — HSR Layout<br>Spinora by Shaivika Groups</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#/book?service=wash-fold">Wash &amp; Fold — ₹99/kg</a>
+      <a href="#/book?service=wash-iron">Wash &amp; Iron — ₹149/kg</a>
+      <a href="#/book?service=dry-clean">Dry Clean — ₹199/piece</a>
+      <a href="#/book?service=premium">Premium Care — ₹249/kg</a>
+      <a href="#/pricing">Full pricing</a>
+    </div>
+    <div class="footer-col">
+      <h4>Solutions</h4>
+      <a href="#/book">Book a pickup</a>
+      <a href="#/track">Track your order</a>
+      <a href="#/partner">Laundry partner dashboard</a>
+      <a href="#/delivery">Delivery partner view</a>
+      <a href="#/admin">Admin console</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#/faq">FAQ</a>
+      <span>Shaivika Groups</span>
+      <span>Asset-light marketplace</span>
+      <span>Building Technology. Empowering People.</span>
+    </div>
+  </div>
+  <div class="footer-smoke" aria-hidden="true">
+    <span class="smoke-puff p1"></span><span class="smoke-puff p2"></span><span class="smoke-puff p3"></span><span class="smoke-puff p4"></span><span class="smoke-puff p5"></span>
+    <div class="smoke-word">SPINORA</div>
+  </div>
+  <div class="footer-bottom">© 2026 Shaivika Groups • Spinora — Bengaluru pilot. Prices include pickup &amp; delivery where shown. <span class="footer-legal">Privacy • Terms • Refunds — published at pilot launch.</span></div>
+</footer>
+
+
+<nav class="glass-tabbar" id="glassTabbar" aria-label="Quick navigation">
+  <span class="tab-droplet" aria-hidden="true"></span>
+  <a href="#/" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>Home</span></a>
+  <a href="#/book" data-tab="book"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M4 10h16M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg><span>Book</span></a>
+  <a href="#/track" data-tab="track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.4-6.5-10.4A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.6C18.5 15.6 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="10.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.9"/></svg><span>Track</span></a>
+  <a href="#/partner" data-tab="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="13" r="4.4" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M8.6 13c1.1-1.5 2.3.5 3.4-.7s2.3.5 3.4-.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Partner</span></a>
+</nav>
+<div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Track your order" hidden>
+  <form class="search-card" id="searchForm">
+    <h3>Track your order</h3>
+    <p>Enter your Spinora order ID to see live status.</p>
+    <label for="searchOrderId">Order ID</label>
+    <input id="searchOrderId" placeholder="e.g. LOD-2401" autocomplete="off">
+    <div class="action-row">
+      <button class="btn btn-primary" type="submit">Track order</button>
+      <button class="btn btn-ghost" type="button" id="searchClose">Close</button>
+    </div>
+  </form>
+</div>
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+<script src="app.js?v=20261222c"></script>
+<script src="app2.js?v=20261222c"></script>
+</body>
+</html>
