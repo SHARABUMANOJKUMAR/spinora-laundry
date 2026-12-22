@@ -583,8 +583,8 @@ function render(){
   else if(path==="delivery"){ html=viewDelivery(); routeName="delivery"; init=()=>initDelivery(); }
   else if(path==="admin"){ html=viewAdmin(); routeName="admin"; init=()=>initAdmin(); }
   else if(path==="business"){ html=viewBusiness(); routeName="business"; init=()=>initBusiness(); }
-  else if(path==="pricing"){ html=viewPricing(); routeName="home"; }
-  else if(path==="faq"){ html=viewFaq(); routeName="home"; init=()=>initFaq(); }
+  else if(path==="pricing"){ html=viewPricing(); routeName="pricing"; }
+  else if(path==="faq"){ html=viewFaq(); routeName="faq"; init=()=>initFaq(); }
   else { html=`<section class="section"><div class="wrap" style="max-width:680px"><div class="card empty-state">${ICONS.empty}<h2>Page not found</h2><p>That page does not exist. Head back home or book a pickup.</p><div class="action-row" style="justify-content:center"><a class="btn btn-primary btn-sm" href="#/">Go home</a><a class="btn btn-ghost btn-sm" href="#/book">Book a pickup</a></div></div></div></section>`; }
   app.innerHTML = html;
   app.classList.remove("page-enter"); void app.offsetWidth; app.classList.add("page-enter");
@@ -598,7 +598,7 @@ function render(){
   window.scrollTo({top:0});
   if(init) init();
   initReveal(); initTilt(); initParallax(); initSpatial();
-  document.title = ({home:"Spinora — Laundry, Handled. Book • Pickup • Wash • Track • Deliver | Shaivika Groups",book:"Book a Pickup — Spinora",track:"Track Order — Spinora",partner:"Laundry Partner Dashboard — Spinora",delivery:"Delivery Partner — Spinora",admin:"Admin Console — Spinora",business:"Spinora for Business — B2B Laundry"})[routeName] || document.title;
+  document.title = ({home:"Spinora — Laundry, Handled. Book • Pickup • Wash • Track • Deliver | Shaivika Groups",book:"Book a Pickup — Spinora",track:"Track Order — Spinora",partner:"Laundry Partner Dashboard — Spinora",delivery:"Delivery Partner — Spinora",admin:"Admin Console — Spinora",business:"Spinora for Business — B2B Laundry",pricing:"Pricing — Spinora",faq:"FAQ — Spinora"})[routeName] || document.title;
 }
 window.addEventListener("hashchange", render);
 (function initMobileMenu(){
